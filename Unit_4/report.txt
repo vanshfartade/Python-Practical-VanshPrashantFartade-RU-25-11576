@@ -1,0 +1,16 @@
+SERVER LOG SUMMARY
+Lines: 24
+Words: 148
+Characters: 1218
+
+Events by severity
+INFO         14
+WARNING       6
+ERROR         4
+
+Top five words in messages
+database        8
+server          6
+report          6
+request         6
+connection      6
