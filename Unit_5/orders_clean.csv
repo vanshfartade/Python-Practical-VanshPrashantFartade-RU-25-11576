@@ -1,0 +1,17 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+101,2026-11-01,North,Stationery,Notebook,5.0,70.0,350.0
+102,2026-11-02,South,Electronics,Mouse,2.0,450.0,900.0
+103,2026-11-03,East,Stationery,Pen,12.0,15.0,180.0
+104,2026-11-04,West,Electronics,Keyboard,1.0,950.0,950.0
+105,2026-11-05,North,Books,Atlas,3.0,350.0,1050.0
+106,2026-11-06,South,Books,Dictionary,4.0,250.0,1000.0
+107,2026-11-07,East,Electronics,Mouse,4.0,450.0,1800.0
+108,2026-11-08,West,Stationery,Marker,8.0,40.0,320.0
+109,2026-11-09,North,Electronics,Cable,6.0,150.0,900.0
+110,2026-11-10,East,Books,Atlas,2.0,350.0,700.0
+111,2026-11-11,South,Stationery,Notebook,7.0,70.0,490.0
+112,2026-11-12,North,Books,Handbook,3.0,250.0,750.0
+113,2026-11-13,West,Electronics,Mouse,4.0,450.0,1800.0
+114,2026-11-14,North,Books,Guide,2.0,300.0,600.0
+115,2026-11-15,South,Electronics,Cable,5.0,150.0,750.0
+116,2026-11-16,North,Stationery,Pencil,9.0,10.0,90.0
